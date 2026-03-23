@@ -1,0 +1,11 @@
+node_modules
+.env
+firebase-debug.log
+firebase-debug.*.log
+dist
+lib
+functions/lib
+functions/node_modules
+.firebaserc
+firebase.json
+package-lock.json
